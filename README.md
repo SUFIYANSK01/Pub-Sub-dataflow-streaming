@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pub/Sub → Dataflow Streaming Pipeline
 
 This repository contains a complete end-to-end **streaming data pipeline** using:
@@ -111,3 +112,6 @@ No credentials or secrets are committed
 Uses Application Default Credentials (ADC)
 
 All infrastructure values are environment-based.
+=======
+# Data-flow-streaming-pipeline
+>>>>>>> 51ae6919b447e41862054235e86fe801a8bc2633
